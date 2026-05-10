@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Library</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Full Name</string>
+    <string name="phone">Phone Number</string>
+    <string name="search_books">Search Books...</string>
+    <string name="logout">Logout</string>
+    <string name="home">Home</string>
+    <string name="profile">Profile</string>
+    <string name="books">Books</string>
+    <string name="issued_books">Issued Books</string>
+    <string name="admin_login">Admin Login</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="book_management">Book Management</string>
+    <string name="user_management">User Management</string>
+    <string name="issue_return">Issue / Return</string>
+    <string name="add_book">Add Book</string>
+    <string name="edit_book">Edit Book</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="book_title">Book Title</string>
+    <string name="author">Author</string>
+    <string name="isbn">ISBN</string>
+    <string name="category">Category</string>
+    <string name="quantity">Quantity</string>
+    <string name="available">Available</string>
+    <string name="not_available">Not Available</string>
+    <string name="issue_book">Issue Book</string>
+    <string name="return_book">Return Book</string>
+</resources>

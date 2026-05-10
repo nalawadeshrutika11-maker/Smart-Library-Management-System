@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.smartlibrary">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Smart Library"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".HomeActivity" />
+        <activity android:name=".BookDetailActivity" />
+        <activity android:name=".ProfileActivity" />
+
+        <activity android:name=".admin.AdminLoginActivity" />
+        <activity android:name=".admin.AdminDashboardActivity" />
+        <activity android:name=".admin.BookManagementActivity" />
+        <activity android:name=".admin.AddEditBookActivity" />
+        <activity android:name=".admin.UserManagementActivity" />
+        <activity android:name=".admin.UserDetailActivity" />
+        <activity android:name=".admin.IssueReturnActivity" />
+        <activity android:name=".admin.AdminSettingsActivity" />
+        <activity android:name=".admin.OverdueBooksActivity" />
+        <activity android:name=".admin.SearchActivity" />
+        <activity android:name=".admin.ReportsActivity" />
+        <activity android:name=".MyBooksActivity" />
+        <activity android:name=".StudentNotificationsActivity" />
+        <activity android:name=".StudentSettingsActivity" />
+        <activity android:name=".StudentSearchActivity" />
+        <activity android:name=".WishlistActivity" />
+        <activity android:name=".FineDetailsActivity" />
+        <activity android:name=".HelpSupportActivity" />
+        <activity android:name=".BookReviewActivity" />
+
+    </application>
+
+</manifest>
